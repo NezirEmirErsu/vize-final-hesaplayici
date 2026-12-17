@@ -21,5 +21,5 @@ Projeyi kendi bilgisayarınızda çalıştırmak için:
 
 1. Depoyu klonlayın:
    ```bash
-   git clone [https://github.com/NezirEmirErsu/vize-final-hesaplayici.git](https://github.com/NezirEmirErsu/vize-final-hesaplayici.git)
+   git clone https://github.com/NezirEmirErsu/vize-final-hesaplayici.git
    cd vize-final-hesaplayici
