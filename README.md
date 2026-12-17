@@ -4,7 +4,7 @@
 
 ## 🚀 Canlı Demo
 Uygulamayı kurulum yapmadan doğrudan tarayıcıda deneyebilirsiniz:  
-👉 **https://vize-final-hesaplayici.streamlit.app/**
+👉 **[https://vize-final-hesaplayici.streamlit.app/](https://vize-final-hesaplayici.streamlit.app/)**
 
 ## ✨ Özellikler
 * **Final Notu Hesaplama:** Vize notunuzu, geçme notunu ve dersin değerlendirme oranlarını girerek finalden almanız gereken minimum notu hesaplar.
